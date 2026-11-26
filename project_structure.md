@@ -11,7 +11,8 @@ rust-knowledge-base/
 ├── standard-library/
 │   ├── memory-management.md
 │   ├── collections.md
-│   └── slices.md
+│   ├── slices.md
+│   └── option.md
 │
 ├── macros/
 │   └── debugging.md
