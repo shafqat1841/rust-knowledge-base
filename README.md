@@ -32,4 +32,4 @@ Understand first, implement second, document third, and revisit periodically.
 
 **Language:** Rust
 
-**Format:** Markdown and Rust code examples
+**Format:** Markdown and Rust code examples.
