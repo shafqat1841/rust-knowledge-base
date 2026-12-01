@@ -6,7 +6,8 @@ rust-knowledge-base/
 │   ├── strings.md
 │   ├── characters.md
 │   ├── vectors.md
-│   └── integers.md
+│   ├── integers.md
+│   └── unsafe-rust.md
 │
 ├── standard-library/
 │   ├── memory-management.md
@@ -20,6 +21,7 @@ rust-knowledge-base/
 ├── examples/
 │   ├── strings.rs
 │   ├── vectors.rs
-│   └── memory.rs
+│   ├── memory.rs
+│   └── unsafe.rs
 │
 └── LICENSE
