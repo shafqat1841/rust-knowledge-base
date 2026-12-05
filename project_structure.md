@@ -22,6 +22,15 @@ rust-knowledge-base/
 │   ├── strings.rs
 │   ├── vectors.rs
 │   ├── memory.rs
-│   └── unsafe.rs
+│   └── unsafe/
+│       ├── atomic_example
+│       ├── get_unchecked_example.rs
+│       ├── integer_arithmetic.rs
+│       ├── maybe_uninit_example.rs
+│       ├── pointer_arithmetic.rs
+│       ├── raw_pointer_example.rs
+│       ├── union_example.rs
+│       ├── unsafe_function_example.rs
+│       └── unsafe_trait_example.rs
 │
 └── LICENSE

@@ -40,7 +40,7 @@ Navigate to the root directory of the repository.
 **Compile a Rust file:**
 
 ```bash
-rustc examples/unsafe.rs
+rustc examples/unsafe/atomic_example.rs
 ```
 
 This generates an executable named `unsafe` (or `unsafe.exe` on Windows) in the current directory.
@@ -48,7 +48,7 @@ This generates an executable named `unsafe` (or `unsafe.exe` on Windows) in the 
 **Run the executable:**
 
 ```bash
-./unsafe
+./atomic_example
 ```
 
 ### 2. Specify a Custom Executable Name
@@ -56,7 +56,7 @@ This generates an executable named `unsafe` (or `unsafe.exe` on Windows) in the 
 You can specify the executable name using the `-o` option.
 
 ```bash
-rustc examples/unsafe.rs -o unsafe_example
+rustc examples/unsafe/atomic_example.rs -o unsafe_example
 ```
 
 Run it:
@@ -70,7 +70,7 @@ Run it:
 You can compile and execute a Rust program in one step using:
 
 ```bash
-rustc examples/unsafe.rs -o unsafe_example && ./unsafe_example
+rustc examples/unsafe/atomic_example.rs -o unsafe_example && ./unsafe_example
 ```
 
 ### 4. Using Cargo
